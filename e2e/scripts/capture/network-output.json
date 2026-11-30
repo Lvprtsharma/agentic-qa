@@ -1,0 +1,2095 @@
+[
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347762614,\"pageloadId\":\"6375c5d4-b0e6-4faa-8d99-1a02f8255945\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/login\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10",
+    "responseSample": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347765331&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119860442~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795347765&sct=1&seg=0&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Flogin&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2777",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=L_i_38YwlY8DUXXV",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=OqWIhI8P7wRsACNh",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=xB_VxW9rdMIodmjc",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=RAkd0qCdjDrGikkd",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=MEpbe2VcPjOG9tRD",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=0iiBxYIaHskclsRh",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/forgot-password?_rsc=elZ-7tNfl6U30VRl",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[4258"
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�[���8�\u0015����\fH7IQ\u0014Ձ���d'��c.��=�a�\u0012m+-KjIn�}��=�=�=�]��-u;�I'{-f�\u0016�����U\u0015)�?�A�\u0013DGj\u0014Fdn\u001a�0�\u00143?�h�Tj!Y�%\b�d����\u0011F��_ߪ���Ъi�����Z���/�b�'��X��u~u�\u0015�4GS�4:�L|�\u0015fRQ\u001cQ9�\u0013�1c\u0003����\f�\u0014�\u0011��g�W\u0012�JaF",
+    "responseSample": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za200zd9207822250xf1&_p=1795347765331&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938469~119860442~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795347765&sct=1&seg=0&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Flogin&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=scroll&epn.percent_scrolled=90&_et=13&tfd=4868",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�\\���8r~\u0015E�ζgI\u000f%K�,�\u0017��=��^p�\u000bܠa\u0004�Eۜ�E�Dw�c4�gɣ�I\u0002���dJmw�e.Io�v[�)\u0016��\u0015�ŒO6��{\u001b���t\u0006��c\u001b�����\t'\u001e���0\\\u0007N��6����㗣\rl'_��Kx��\u0003�����gE����p���&g�4\u001e����\u0012���'lCS{\u0001llG��N�\u0002� ���Ɂ������O����`\u0003{�\u000e!�\u0017�",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=Cb8ooOeSwWVF8a2z",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=Cb8ooOeSwWVF8a2z",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347767559,\"pageloadId\":\"48c476e9-289c-4b62-8f3c-fd48b5049402\",\"n\":2,\"eventType\":1,\"nt\":\"soft-navigation\",\"location\":\"https://qaplayground.com/bank/dashboard\",\"referrer\":\"https://qapla",
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347768810&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Faccounts&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_ee=1&tfd=337",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347768502,\"pageloadId\":\"f11597ba-1d14-40d1-aa2e-250a88bffa77\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/accounts\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts/acc-savings-1?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts/acc-checking-1?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "0:{\"f\":[[[\"\",{\"children\":[\"(demo)\",{\"children\":[\"bank\",{\"children\":[\"accounts\",{\"children\":[[\"id\",\"acc-checking-1\",\"d\",null],{\"children\":[\"__PAGE__\",{}]}]}]}]}]},\"$undefined\",\"$undefined\",16],null,[null,null],true]],\"q\":\"\",\"i\":false,\"S\":false,\"h\":null,\"b\":\"4ldchgYXiSy44LUGEEHdn\"}\n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�<��6���Ï�$\u0005p\u0000\u0010\u0000�I�&�/v%q�������)��$z(R&)�h�v��\u001e��\u001b\u0014Ei>l���ۻ�mY�\u0006��э�@������\b� J�Ե)e�\t&e��n\u0011�s+�Ō2:�����(������w��L�\u001f�l�us~v�.]\u0017�nQW�r\u0016d��l��Wgi�U��m�є��ǒ�L�X�D�\t\u001bk&��o\u001539ac\u0018C�\u0019�̊슲q7�?�?/��",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts/acc-savings-1?_rsc=L5Z0yzs0DG8tIm2U",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=V3G11O1sE5MhU9Ha",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts/acc-checking-1?_rsc=L5Z0yzs0DG8tIm2U",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n4:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=_PnGhwASVE1R8gce",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=tenVtR-DGsjlMc2w",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=NuFCK6Jig4gCPkcP",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=Bw_m8izg5SvQq8P8",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8065"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=bCnz4hh2aMAMO1gx",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�Q�n�0\f�\u0017?�B\u001cB\u001a�+��\u0014(eK\u0003�0D���\u0004*Z��ɲe�>ǷO�锓�Lt�\u000e�:X�\u0004s\u0002\u0016B��Ƙ���U\u0004��yy,\u0004��|���@lB�\u0010��\u0014�w�;�4C7�**�[|��=�e�M>�T�,��YCfO0C*\u0003�2$��2\u0003�e�\n�*U o?�Ɔ�@ׄ�r� ���@�Ϊ�`m\u00042�\u001c��\u000b\u0005\u0001?9�o���#\u0018\n9�]�@�<GM�5�\u000e",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=6J3evkTSyAS2qalI",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=hI0bGbSjDsj_nkSC",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2750"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=4T--Pfp2DmNJzsIk",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=f-2Ek8Tv9h9WpqAU",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7644"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=bd80OKk6VDwgEdXB",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2026"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=TP04t68leNMZU22K",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=4LuhJygV9G8jM255",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[1950"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=xidyGAv_J38Zg-iv",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=3d1SiDyHh3CIRypY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=1CyMjcKnAds9Dr83",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8484"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=N0k9vC8xjcc55-Bu",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=dTDd7dfyoGeTfET3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2522"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=Y1YkI8UdEns-X1bH",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=RyPJv4N2g1AXrWiF",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7139"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=ZuoOGiLTCW4CWZg4",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=dIU3xLGSN4Yhxcvr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8755"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=LSlM1MeFKhudOULL",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=aPmFkyDkc5RRPqJo",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7807"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=dIa6Ev19uBVuayQN",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347773023&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Ftransactions&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_ee=1&tfd=341",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347772727,\"pageloadId\":\"a54855ff-3104-4f43-915e-e6693ff34658\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/transactions\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�}���F�دtP�\\�ՍA�����[c[w�Z[ެe�a�S \b�Ѐ\u0004\u0005��\u0019�r+ߒO˗���\u0006\b�13�X�&5%�\"N�\u000fN�w7���y�c/�#��l�5�G9\r(\u000f$��\u0017Q4\u000f���yԛ������ǫ量ѽG\u0015\r���l�M}yq�!�\u0014���*�뙟���i���h�d]'i���ڛP/�.�cN#��(�q\u0010N�XS·�\"�|Bǆ��\réP\u0011\u0015ZP\u0011ET�",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=rSUlqLeb5gxn6uq3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=VojE8URFMkRVeXrK",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=CFwfIv82Yu57iSPe",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=tugedkw4wph1pLNn",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=rGZSfC0gzpF55pKS",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8065"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=SOqdNqCsC9JQrtVw",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=14KeFfsYIvnmzGC_",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2750"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=JU_YncmYrLu3jMpf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=a_nHltoA21A8TSmq",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=PzfpVoMr3S2Rb1iF",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=bK5Zte3lFxBgHj1O",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2026"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=FvMwNCug365e11lu",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[1950"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=IZZA82joi6kaJvJR",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7644"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=3JMV61y6VMrI-7bs",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=fQlb4sgseLhPCgrv",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=9Rlv5MIiA_shSGJh",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8484"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=y4oyycyWJEJzbhla",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=9Uz2bu5BX8jWaPYB",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2522"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=d8AX4D6jmOg_VNQS",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7139"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=nnNvWjYKSKp_e8VT",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=K631D_2tLBDEO_zY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=f-F4-nOtwlYigu66",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8755"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=oLGF1xAVk6mJIjOr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=dDN9d0w7JYyD7GVu",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=fWRIB25mxpUlywcr",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7807"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347777438&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Fnotifications&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_ee=1&tfd=326",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347777143,\"pageloadId\":\"16896b0d-00e7-42b4-b109-c61bf30b2d3c\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/notifications\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":",
+    "responseSample": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�\\�۶�~\u0015,~�IR\u0000\u0007W\u0002����$�Ʈ�N6vr.Ze�� �\u001e��IJ3��=�ϲ��O���E��b;\u0013�:���X&q�F���u\u0003�`�ϧ�\u000560\u0011��:Ƅ\u0013F8\u0013\u0004\u001fV�.C��\u0016��������\t���ݭ=`�\t�𺮷���ٻx�ŇUY��E�\u0014��y�_��E�.�$��\"����\u0018�O��X�C�H��\u0019�*���]X�gd���Z:�\b��К\bk�",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=b_9AE7qQz7GNKrP2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=qY7nYAskyqJVq9Wc",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=Or_jKQZtWdylIqHR",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=H-vB0P8Kdnhr87vb",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=X0L7JzfGInf-kD9X",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8065"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=6Xqk-qPoZ_kU03jQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=bv9YRC0X4NaXe3jQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2750"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=xVEZBcDni-bH6o1E",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=1eJ5eUGFusqFg8XY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=ZJQvij34Kb4DQ0qJ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7644"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=DbeTuULplYRFbrrW",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2026"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=YUwmgX-PyECjqTR3",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=yMYU15rCLTKbo9Cj",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=AVc0wqmKkLct6JmX",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=wMGIJWGQxBzjj0oI",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[1950"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=nnvbJN8rUeAJ2WoI",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=XjQM-e91wf8UYNH-",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8484"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=Tc7sYHM2IbbupdGn",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2522"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=X_J-62ahDI7Zlkuo",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=CbehiO-HYf5WXZBK",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7139"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=wRDUFb2BF75fHzSl",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=1Nz3ssjWrEcZlbGZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8755"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=zeVisC9FS0A84rDQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=_I_DLHVznsO-wZnX",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=Lm24oLT9ELJOLGt6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7807"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347781748&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Fprofile&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_ee=1&tfd=322",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347781458,\"pageloadId\":\"75d262a3-3c36-4b51-b957-2e6c01e9ddea\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/profile\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�<��8r���Gnw\u000b�\u0010 @����f}��u��e׻w����(H��\"e��F�J*ϒG˓��AR����\u001d�Urue[&\u001b�n|4�\u000b\u0000��Zz9��\u0017y&�s�$�\t�3�\u000bF��(Z�b�/(����xw���j��.:R\u00162\u001f��u�l�ˋ�\u000f�6O����\u0015\u000b/-7\u0017󤸹�V�2�-�1����T���0�Y�36UL�񻌘��i�d�r�LjŤ�LF\u0001��",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=jo35NhNhaAC88yYY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=473l5S-14x2Eb2Sv",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=zY1kL_tLLSgC2DCQ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=nu5cuaEFZ1SEynEc",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8065"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=aBGn1sYqg3mKIQ1E",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=2fvGbZsla0dcryAG",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=CdGqL7s3A9d3ZUgE",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=eigCz-FsiogtMudY",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2750"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=NUfUmiOqcuwlu_Wc",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=spcgBzYwK2d3fVSf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7644"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=QPfBBHqaDP-N_Qjq",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=XJ-VQE8T6TJJDfxM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2026"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=pM9JcxurfrTmTwDd",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[1950"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=CRORxhEWwKowTiKt",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=jFlyyIcDsZTeOtla",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8484"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=00hnKipr2GPxkeBT",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=x6dteexFcba62JtF",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=WY6EncR5DkVkZaQZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2522"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=bwhmkHi214TY026h",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=DTtf3vrPlCTbI6T7",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7139"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=AVEJIBsBKcvdHJCh",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=K4NfF8evcXvDJgHk",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8755"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=Hr7cw6yS7fwHwTcM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=0MOgWLcfPKk0L-Un",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=XVFWYcj708O39MAj",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7807"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347786134&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Fapply-loan&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_ee=1&tfd=348",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347785835,\"pageloadId\":\"a9842116-dbee-464b-a1e6-1fc4fd3d6138\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/apply-loan\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"20",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�}���6���\u0018q��\u0003`�I���m�=�鎱�s�\u001e���4\u0015\u0014Œ�D5Iգ/vc��>���\"\u0013 E�QU�����v�.K�g\u0002�F\u0002��a\u001e^NC\u0016��$t��iH8a�3N�����1ߖ���������!\ty=��އ�\u0010������6�\u0017\u0017��m��/�j�YDY������\u0017�v[�ӲJ7ጄix9�2b\t�-#\t�gd�\t����\u0012>#Ә��\u000fЊ\b\re\t\u0011",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=ffvfc-rfS6DTCg3l",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=jgbvTa3Cbr6AcyjW",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=qDpmTfJbGa0pZSi9",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=L4fsXb_dnPAAja0F",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8065"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=lIlLOqFj_p__xbvy",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=Ga_rghEhHwsnXaxX",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=jKr9fU7QXTD_O-Qh",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=E173LWpIkEJlpGSv",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=tT5ICu1Sqj8MkZyO",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2750"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=NI2zrTlY_v57s-uA",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7644"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=ze5wZApIge39acZV",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=kMMGZ0rMoc2OC_ht",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=DvJDNDy_KmeDyaU2",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2026"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=pj7EgEiXoPg9CkXD",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[1950"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=OUlFLRSbk6qji2XH",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=5042G1LQeMpHPv8r",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8484"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=YLtKJNmPespIfY7G",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=AoJdsUKJYXD5jhnL",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2522"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=kyGymVt4VxD2awpU",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=LKnodb56PgvFtOnZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7139"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=LvybJ_K_s4QgyHDd",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=USaXNgM-kVxm_OvV",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8755"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=nK6wwNo_-3tp1oeT",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=4fSOahT4VMRsUIIf",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=EysKaSlvDsrd37WF",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7807"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za200zd9207822250xf1&_p=1795347786134&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785234&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Fapply-loan&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=scroll&epn.percent_scrolled=90&_et=14&tfd=5349",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za208zd9207822250xf1&_p=1795347792652&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Ftransfer&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=page_view&_ee=1&tfd=846",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  },
+  {
+    "method": "POST",
+    "url": "/cdn-cgi/rum?",
+    "status": 204,
+    "requestBody": "{\"startTime\":1795347791838,\"pageloadId\":\"14abe8c2-49c4-4dee-bde0-ca3960bb2052\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://qaplayground.com/bank/transfer\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026",
+    "responseSample": ""
+  },
+  {
+    "method": "POST",
+    "url": "https://j.clarity.ms/collect",
+    "status": 204,
+    "requestBody": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0013�<\r��6v\u0005�L{I\u0006�\u0002 H��Qo6�/�$�����UU4\u0014\tI��C&)i���������t\u001e@R�vW^g�t:�Y{-=\u0000���}����5��b�\u0004�\n�B7\u0011&�0K�a\u0015\u0004K�o�\u0004\u0013�����\u0003&�W����\u0001��0��M��//.�G�,:��r[$N\\�\u0017����h������3�#|9�r\u0012\u0010�\u0007��̟��$������\u0019�zD�-\tA�/�",
+    "responseSample": ""
+  },
+  {
+    "method": "GET",
+    "url": "/api/auth/get-session",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "null"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=GQC5Rf_2LS8CNcL6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": ":HL[\"/_next/static/chunks/2y7f-hr76y0v5.css\",\"style\"]\n:HL[\"/_next/static/chunks/0y2c92didw2xq.css\",\"style\"]\n:HL[\"/_next/static/media/051742360c26797e-s.p.1bkzbscqrt8rl.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2\",\"font\",{\"cr"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=715f31cHUMDK4mT7",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[801729,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ConditionalSiteChrome\"]\n3"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=grjNMJ8PNwQF-jmu",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=h8g4896WozAG289Z",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[332362,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientSegmentRoot\"]\n3:I[9"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=BM7kajrQ_ve0sUX8",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/dashboard?_rsc=ZAa3wUe-zn1HT2-P",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7807"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=vvlNUDR_zTNWPSpM",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/test-cases?_rsc=xz871RUQWsrzPyg_",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8065"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=21uZP58oItahFhNy",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2750"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=roNdmhdbwKwPRJzc",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/notifications?_rsc=9UE6q50advn_xXTx",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7644"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=QV9n1caJhXQWwxHB",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=L3BHiYxghK9LgbFV",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2026"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/profile?_rsc=7qCHSVsT82ejWij0",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/apply-loan?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=nFQ3TSVSKDhQ9KT6",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transactions?_rsc=433pI-Ep_YhBpZZi",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[1950"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=0mgdoWesveVQp4WX",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/bill-pay?_rsc=A619J18zDnmzAiKC",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8484"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=0gw-SlMJUG-ee5kU",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/send-money?_rsc=qpgLLQzvMsvSmw6X",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[2522"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=nIDf8kgONW5t2WJG",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=VXb-WjQzxzB58Qvl",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[7139"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/transfer?_rsc=wVOXD7hgd41h6xxZ",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[125355,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ViewportBoundary\"]\n3:I[12"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=gbToeKaEH9znHaE7",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[76073,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"default\"]\n3:I[360135,[\"/_n"
+  },
+  {
+    "method": "GET",
+    "url": "/bank/accounts?_rsc=G3MrdsqMgOA2nwZi",
+    "status": 200,
+    "requestBody": null,
+    "responseSample": "1:\"$Sreact.fragment\"\n2:I[912124,[\"/_next/static/chunks/218tyr83ab9lc.js\",\"/_next/static/chunks/0d3vtbwuuyc1m.js\",\"/_next/static/chunks/30guqrd1gpgxl.js\",\"/_next/static/chunks/0ewdvs3f2mf_y.js\",\"/_next/static/chunks/198ue41cma4t8.js\",\"/_next/static/chunks/0jvo-1ctd3t7v.js\"],\"ClientPageRoot\"]\n3:I[8755"
+  },
+  {
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-Z4H9RTYGS4&gtm=45je6bh1v9207822250za200zd9207822250xf1&_p=1795347792652&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=283441560.1795347765&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1680x906&uaa=arm&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=macOS&uapv=15.6.1&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938469~120213116~120385423~120469145~120469153~121246026~121246034~123785233&sid=1795347765&sct=1&seg=1&dl=https%3A%2F%2Fqaplayground.com%2Fbank%2Ftransfer&dt=QA%20Playground%20-%20Master%20Automation%20Testing&en=scroll&epn.percent_scrolled=90&_et=7&tfd=5848",
+    "status": 204,
+    "requestBody": null,
+    "responseSample": null
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "capturedAt": "2026-11-22T11:34:49.397Z",
+  "accountsBefore": [
+    "Everyday Checking\n\n****4321\n\n\tChecking\t$4,250.00\tActive\t\nView",
+    "High-Yield Savings\n\n****8765\n\n\tSavings\t$12,800.00\tActive\t\nView"
+  ],
+  "reviewUrl": "https://qaplayground.com/bank/transfer",
+  "reviewButtons": [
+    "Cancel",
+    "Confirm Transfer",
+    "Close"
+  ],
+  "afterConfirmUrl": "https://qaplayground.com/bank/transfer/confirmation",
+  "afterConfirmText": [
+    "From",
+    "Everyday Checking",
+    "To",
+    "High-Yield Savings",
+    "Amount",
+    "$1.00",
+    "Date",
+    "Nov 22, 2026",
+    "Memo",
+    "probe memo",
+    "Back to Dashboard",
+    "Make Another Transfer"
+  ],
+  "accountsAfter": [
+    "Everyday Checking\n\n****4321\n\n\tChecking\t$4,249.00\tActive\t\nView",
+    "High-Yield Savings\n\n****8765\n\n\tSavings\t$12,801.00\tActive\t\nView"
+  ],
+  "txnFirstRowAfter": "Nov 22, 2026\tEveryday Checking\tTransfer to High-Yield Savings — probe memo\tTransfer\t-$1.00",
+  "notifTitlesAfter": [
+    "Transfer Completed"
+  ],
+  "profileEditButtons": [
+    "",
+    "Logout",
+    "Cancel",
+    "Save Changes",
+    "Cancel",
+    "Change Password",
+    "Reset All My Data",
+    ""
+  ]
+}

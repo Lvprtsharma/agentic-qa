@@ -1,0 +1,143 @@
+{
+  "capturedAt": "2026-11-22T11:24:36.825Z",
+  "transferEmptyReviewDisabled": false,
+  "transferEmptySubmit": {
+    "url": "https://qaplayground.com/bank/transfer",
+    "text": "Skip to content\nSecureBank\n2\nLogout\nMAIN\nDashboard\nAccounts\nTransfer\nSend Money\nBill Pay\nTransactions\nApply Loan\nACCOUNT\nNotifications\n2\nProfile\nTest Cases\nST\nstandard_user\nTransfer Money\nMove funds between your accounts\nFrom Account\nSelect account\nTo Account\nSelect account\nAmount\n$\nMemo (optional)\nTransfer Date\nToday\nSchedule for later\nReview Transfer\nCancel"
+  },
+  "transferFromOptions": [
+    "Everyday Checking — $4,250.00",
+    "High-Yield Savings — $12,800.00"
+  ],
+  "transferToOptionsAfterFrom": [
+    "High-Yield Savings — $12,800.00"
+  ],
+  "transferReview": {
+    "url": "https://qaplayground.com/bank/transfer",
+    "text": "Skip to content\nSecureBank\n2\nLogout\nMAIN\nDashboard\nAccounts\nTransfer\nSend Money\nBill Pay\nTransactions\nApply Loan\nACCOUNT\nNotifications\n2\nProfile\nTest Cases\nST\nstandard_user\nTransfer Money\nMove funds between your accounts\nFrom Account\nacc-checking-1\nTo Account\nacc-savings-1\nAmount\n$\nAvailable: $4,250.00\nMemo (optional)\nTransfer Date\nToday\nSchedule for later\nReview Transfer\nCancel\nConfirm Transfer\nFrom\nEveryday Checking\nTo\nHigh-Yield Savings\nAmount\n$1.00\nDate\n2026-11-22\nCancel\nConfirm Transfer\nClose",
+    "buttons": [
+      "Cancel",
+      "Confirm Transfer",
+      "Close"
+    ]
+  },
+  "transferAmountAfterLetters": "",
+  "sendEmptyReviewDisabled": false,
+  "sendEmptySubmit": {
+    "url": "https://qaplayground.com/bank/send-money",
+    "text": "Skip to content\nSecureBank\n2\nLogout\nMAIN\nDashboard\nAccounts\nTransfer\nSend Money\nBill Pay\nTransactions\nApply Loan\nACCOUNT\nNotifications\n2\nProfile\nTest Cases\nST\nstandard_user\nSend Money\nPay someone externally\nFrom Account\nSelect account\nPayee\nAdd\nSelect a payee\nAmount\n$\nNote (optional)\nReview & Send\nCancel"
+  },
+  "payeeOptions": [
+    "Rahul Sharma — Chase Bank",
+    "Priya Mehta — Bank of America",
+    "Amit Verma — Wells Fargo"
+  ],
+  "billEmptyReviewDisabled": false,
+  "billEmptySubmit": {
+    "url": "https://qaplayground.com/bank/bill-pay",
+    "text": "Skip to content\nSecureBank\n2\nLogout\nMAIN\nDashboard\nAccounts\nTransfer\nSend Money\nBill Pay\nTransactions\nApply Loan\nACCOUNT\nNotifications\n2\nProfile\nTest Cases\nST\nstandard_user\nPay a Bill\nPay utilities and services\nFrom Account\nSelect account\nBiller\nAdd\nAmount\n$\nPayment Date\nScheduling a future date will queue the payment.\nMemo (optional)\nReview Payment\nCancel"
+  },
+  "billerOptions": [
+    "City Electric Co.\nRef: ACC-0042",
+    "Metro Water Utility\nRef: ACC-7731",
+    "FastNet Internet\nRef: ACC-2219",
+    "Pacific Gas & Power\nRef: ACC-3345",
+    "Skyline Cable TV\nRef: ACC-5567",
+    "Verizon Wireless\nRef: ACC-8890",
+    "SafeGuard Insurance\nRef: ACC-1123",
+    "GreenWaste Disposal\nRef: ACC-4456",
+    "StreamMax\nRef: ACC-9901",
+    "AT&T Landline\nRef: ACC-1145"
+  ],
+  "txnAccountOptions": [
+    "All accounts",
+    "Everyday Checking",
+    "High-Yield Savings"
+  ],
+  "txnPrevDisabledOnPage1": true,
+  "txnTypeControl": [
+    "all"
+  ],
+  "txnTypeTrigger": 1,
+  "txnNoMatch": {
+    "text": "Skip to content\nSecureBank\n2\nLogout\nMAIN\nDashboard\nAccounts\nTransfer\nSend Money\nBill Pay\nTransactions\nApply Loan\nACCOUNT\nNotifications\n2\nProfile\nTest Cases\nST\nstandard_user\nTransactions\nAll activity across your accounts\nSearch\nAccount\nall\nType\nAll\nCredits\nDebits\nClear\nDate \tAccount\tDescription\tCategory ↕\tAmount ↕\nNo transactions match your filters.\nNo transactions\n‹\n1\n›\nDownload CSV"
+  },
+  "txnSearchUber": {
+    "rows": [
+      "Jun 18, 2026\tEveryday Checking\tUber\tTransport\t-$18.75"
+    ]
+  },
+  "notifMarkReadCount": 2,
+  "notifHeading": "2 unread notifications",
+  "passwordMismatch": {
+    "text": "Skip to content\nSecureBank\n2\nLogout\nMAIN\nDashboard\nAccounts\nTransfer\nSend Money\nBill Pay\nTransactions\nApply Loan\nACCOUNT\nNotifications\n2\nProfile\nTest Cases\nST\nstandard_user\nProfile & Settings\nPersonal Information\nEdit\nUsername\nstandard_user\nFirst Name\nAlex\nLast Name\nMorgan\nEmail\nalex.morgan@example.com\nPhone\n(415) 555-0101\nAddress\n123 Market Street, San Francisco, CA 94105\nChange Password\nNew passwords do not match.\nCurrent Password\nNew Password\nConfirm New Password\nChange Password\nSecurity\nTwo-Factor Authentication\nUI demonstration only — no real 2FA implemented\nDanger Zone\nResetting your data will restore all accounts, transactions, payees, billers, and notifications to their default seed values. This cannot be undone.\nReset All My Data"
+  },
+  "profileEditFields": [
+    {
+      "name": "",
+      "id": "profile-first-name-input",
+      "type": "text",
+      "value": "Alex",
+      "testid": "profile-first-name-input"
+    },
+    {
+      "name": "",
+      "id": "profile-last-name-input",
+      "type": "text",
+      "value": "Morgan",
+      "testid": "profile-last-name-input"
+    },
+    {
+      "name": "",
+      "id": "profile-email-input",
+      "type": "email",
+      "value": "alex.morgan@example.com",
+      "testid": "profile-email-input"
+    },
+    {
+      "name": "phone_field",
+      "id": "base-ui-_r_8_",
+      "type": "tel",
+      "value": "(415) 555-0101",
+      "testid": "profile-phone-input"
+    },
+    {
+      "name": "",
+      "id": "profile-address-input",
+      "type": "text",
+      "value": "123 Market Street, San Francisco, CA 94105",
+      "testid": "profile-address-input"
+    },
+    {
+      "name": "",
+      "id": "current-password",
+      "type": "password",
+      "value": "bank_sauce",
+      "testid": "current-password-input"
+    },
+    {
+      "name": "",
+      "id": "new-password",
+      "type": "password",
+      "value": "NewPass123!",
+      "testid": "new-password-input"
+    },
+    {
+      "name": "",
+      "id": "confirm-new-password",
+      "type": "password",
+      "value": "Other123!",
+      "testid": "confirm-password-input"
+    }
+  ],
+  "profileEditCancelVisible": 2,
+  "activeNav": {
+    "ariaCurrent": null,
+    "className": "flex items-center gap-2.5 rounded-md px-2 py-2 text-sm transition-colors bg-violet-600 font-medium text-white"
+  },
+  "inactiveNav": {
+    "ariaCurrent": null,
+    "className": "flex items-center gap-2.5 rounded-md px-2 py-2 text-sm transition-colors text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+  },
+  "loginCredentialPanelVisible": false
+}

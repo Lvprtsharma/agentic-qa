@@ -1,0 +1,626 @@
+{
+  "topLevelKeys": [
+    "state",
+    "version"
+  ],
+  "state": {
+    "isSeeded": true,
+    "currentUsername": "string(13)",
+    "users": {
+      "standard_user": {
+        "username": "string(13)",
+        "password": "<redacted>",
+        "role": "string(8)",
+        "status": "string(6)",
+        "profile": {
+          "firstName": "string(4)",
+          "lastName": "string(6)",
+          "email": "string(23)",
+          "phone": "string(14)",
+          "address": "string(42)"
+        }
+      },
+      "locked_user": {
+        "username": "string(11)",
+        "password": "<redacted>",
+        "role": "string(8)",
+        "status": "string(6)",
+        "profile": {
+          "firstName": "string(3)",
+          "lastName": "string(6)",
+          "email": "string(22)",
+          "phone": "string(14)",
+          "address": "string(43)"
+        }
+      },
+      "frozen_user": {
+        "username": "string(11)",
+        "password": "<redacted>",
+        "role": "string(8)",
+        "status": "string(6)",
+        "profile": {
+          "firstName": "string(6)",
+          "lastName": "string(3)",
+          "email": "string(22)",
+          "phone": "string(14)",
+          "address": "string(42)"
+        }
+      },
+      "overdraft_user": {
+        "username": "string(14)",
+        "password": "<redacted>",
+        "role": "string(8)",
+        "status": "string(6)",
+        "profile": {
+          "firstName": "string(5)",
+          "lastName": "string(6)",
+          "email": "string(24)",
+          "phone": "string(14)",
+          "address": "string(42)"
+        }
+      },
+      "slow_user": {
+        "username": "string(9)",
+        "password": "<redacted>",
+        "role": "string(8)",
+        "status": "string(6)",
+        "loadDelay": 2500,
+        "profile": {
+          "firstName": "string(6)",
+          "lastName": "string(4)",
+          "email": "string(23)",
+          "phone": "string(14)",
+          "address": "string(46)"
+        }
+      },
+      "admin_user": {
+        "username": "string(10)",
+        "password": "<redacted>",
+        "role": "string(5)",
+        "status": "string(6)",
+        "profile": {
+          "firstName": "string(5)",
+          "lastName": "string(4)",
+          "email": "string(28)",
+          "phone": "string(14)",
+          "address": "string(43)"
+        }
+      },
+      "error_user": {
+        "username": "string(10)",
+        "password": "<redacted>",
+        "role": "string(8)",
+        "status": "string(6)",
+        "profile": {
+          "firstName": "string(5)",
+          "lastName": "string(6)",
+          "email": "string(24)",
+          "phone": "string(14)",
+          "address": "string(41)"
+        }
+      }
+    },
+    "accounts": {
+      "standard_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": 4250
+        }
+      },
+      "locked_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": 4250
+        }
+      },
+      "frozen_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": 4250
+        }
+      },
+      "overdraft_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": -342.18,
+          "isOverdrawn": true
+        }
+      },
+      "slow_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": 4250
+        }
+      },
+      "admin_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": 4250
+        }
+      },
+      "error_user": {
+        "array": 2,
+        "item": {
+          "id": "string(14)",
+          "name": "string(17)",
+          "type": "string(8)",
+          "accountNumber": "string(8)",
+          "balance": 4250
+        }
+      }
+    },
+    "transactions": {
+      "standard_user": {
+        "array": 18,
+        "item": {
+          "date": "string(10)",
+          "description": "string(26)",
+          "category": "string(6)",
+          "amount": 3200,
+          "type": "string(6)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      },
+      "locked_user": {
+        "array": 18,
+        "item": {
+          "date": "string(10)",
+          "description": "string(26)",
+          "category": "string(6)",
+          "amount": 3200,
+          "type": "string(6)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      },
+      "frozen_user": {
+        "array": 18,
+        "item": {
+          "date": "string(10)",
+          "description": "string(26)",
+          "category": "string(6)",
+          "amount": 3200,
+          "type": "string(6)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      },
+      "overdraft_user": {
+        "array": 8,
+        "item": {
+          "date": "string(10)",
+          "description": "string(13)",
+          "category": "string(9)",
+          "amount": -35,
+          "type": "string(5)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      },
+      "slow_user": {
+        "array": 18,
+        "item": {
+          "date": "string(10)",
+          "description": "string(26)",
+          "category": "string(6)",
+          "amount": 3200,
+          "type": "string(6)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      },
+      "admin_user": {
+        "array": 18,
+        "item": {
+          "date": "string(10)",
+          "description": "string(26)",
+          "category": "string(6)",
+          "amount": 3200,
+          "type": "string(6)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      },
+      "error_user": {
+        "array": 18,
+        "item": {
+          "date": "string(10)",
+          "description": "string(26)",
+          "category": "string(6)",
+          "amount": 3200,
+          "type": "string(6)",
+          "id": "string(22)",
+          "accountId": "string(14)"
+        }
+      }
+    },
+    "payees": {
+      "standard_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      },
+      "locked_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      },
+      "frozen_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      },
+      "overdraft_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      },
+      "slow_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      },
+      "admin_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      },
+      "error_user": {
+        "array": 3,
+        "item": {
+          "id": "string(9)",
+          "name": "string(12)",
+          "accountNumber": "string(9)",
+          "routingNumber": "string(9)",
+          "bankName": "string(10)"
+        }
+      }
+    },
+    "billers": {
+      "standard_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      },
+      "locked_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      },
+      "frozen_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      },
+      "overdraft_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      },
+      "slow_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      },
+      "admin_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      },
+      "error_user": {
+        "array": 10,
+        "item": {
+          "id": "string(10)",
+          "name": "string(17)",
+          "referenceNumber": "string(8)"
+        }
+      }
+    },
+    "notifications": {
+      "standard_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(18)",
+          "body": "string(61)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      },
+      "locked_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(18)",
+          "body": "string(61)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      },
+      "frozen_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(18)",
+          "body": "string(61)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      },
+      "overdraft_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(17)",
+          "body": "string(100)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      },
+      "slow_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(18)",
+          "body": "string(61)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      },
+      "admin_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(18)",
+          "body": "string(61)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      },
+      "error_user": {
+        "array": 4,
+        "item": {
+          "id": "string(9)",
+          "type": "string(7)",
+          "title": "string(18)",
+          "body": "string(61)",
+          "timestamp": "string(24)",
+          "isRead": false
+        }
+      }
+    },
+    "loanApplications": {
+      "standard_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": 4250
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      },
+      "locked_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": 4250
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      },
+      "frozen_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": 4250
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      },
+      "overdraft_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": -342.18,
+            "isOverdrawn": true
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      },
+      "slow_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": 4250
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      },
+      "admin_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": 4250
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      },
+      "error_user": {
+        "array": 6,
+        "item": {
+          "id": "string(11)",
+          "refId": "string(18)",
+          "loanType": "string(4)",
+          "amount": 15000,
+          "termMonths": 36,
+          "interestRate": 4.5,
+          "purpose": "string(11)",
+          "disbursementAccount": {
+            "id": "string(14)",
+            "name": "string(17)",
+            "type": "string(8)",
+            "accountNumber": "string(8)",
+            "balance": 4250
+          },
+          "status": "string(7)",
+          "date": "string(10)"
+        }
+      }
+    },
+    "lastTransferResult": null,
+    "lastSendResult": null,
+    "lastBillPayResult": null,
+    "lastLoanResult": null
+  }
+}

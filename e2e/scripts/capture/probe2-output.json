@@ -1,0 +1,88 @@
+{
+  "capturedAt": "2026-11-22T11:33:40.474Z",
+  "loginPanelHasPassword": true,
+  "loginCopyPasswordButtons": 7,
+  "loginEmptyBanner": "Please enter your username.",
+  "loginAfterFixBanner": {
+    "stillUsernameMessage": false,
+    "incorrectMessage": true
+  },
+  "transferEmptyText": [
+    "From Account",
+    "Select account",
+    "To Account",
+    "Select account",
+    "Amount",
+    "$",
+    "Memo (optional)",
+    "Transfer Date",
+    "Today",
+    "Schedule for later",
+    "Review Transfer",
+    "Cancel"
+  ],
+  "transferEmptyUrl": "https://qaplayground.com/bank/transfer",
+  "sendEmptyText": [
+    "Pay someone externally",
+    "Please select an account.",
+    "From Account",
+    "Select account",
+    "Payee",
+    "Add",
+    "Select a payee",
+    "Amount",
+    "$",
+    "Note (optional)",
+    "Review & Send",
+    "Cancel"
+  ],
+  "sendEmptyUrl": "https://qaplayground.com/bank/send-money",
+  "billEmptyText": [
+    "Please select an account.",
+    "From Account",
+    "Select account",
+    "Biller",
+    "Add",
+    "Amount",
+    "$",
+    "Payment Date",
+    "Scheduling a future date will queue the payment.",
+    "Memo (optional)",
+    "Review Payment",
+    "Cancel"
+  ],
+  "billEmptyUrl": "https://qaplayground.com/bank/bill-pay",
+  "txnTypeButtons": [
+    "",
+    "Logout",
+    "All",
+    "Credits",
+    "Debits",
+    "‹",
+    "1",
+    "2",
+    "›",
+    "Download CSV",
+    ""
+  ],
+  "txnCreditsAmounts": [
+    "+$3,200.00",
+    "+$42.67",
+    "+$500.00",
+    "+$850.00",
+    "+$1,000.00",
+    "+$40.12",
+    "+$1,000.00",
+    "+$38.50"
+  ],
+  "saveDisabledOnMismatch": false,
+  "mismatchAfterSaveText": [
+    "Security",
+    "Two-Factor Authentication",
+    "UI demonstration only — no real 2FA implemented",
+    "Danger Zone",
+    "Resetting your data will restore all accounts, transactions, payees, billers, and notifications to their default seed values. This cannot be undone.",
+    "Reset All My Data"
+  ],
+  "mismatchUrl": "https://qaplayground.com/bank/profile"
+}

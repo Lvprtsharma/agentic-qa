@@ -1,0 +1,132 @@
+name: E2E tests
+
+# Pull requests run the smoke suite (fast gate). Pushes to main run sanity.
+# Nightly runs and manual runs cover everything; the manual run lets you pick the suite.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: 'Suite to run'
+        type: choice
+        options: [smoke, sanity, feature, all]
+        default: smoke
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    name: Playwright (${{ github.event_name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: e2e
+    env:
+      E2E_ENV: ci
+      CI: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history, so a pull request can diff against its base branch.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: e2e/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Choose suite
+        id: suite
+        run: |
+          case "${{ github.event_name }}" in
+            schedule)          SUITE=all ;;
+            workflow_dispatch) SUITE="${{ inputs.suite }}" ;;
+            push)              SUITE=sanity ;;
+            *)                 SUITE=smoke ;;
+          esac
+          echo "suite=$SUITE" >> "$GITHUB_OUTPUT"
+
+      - name: Run tests
+        env:
+          SUITE: ${{ steps.suite.outputs.suite }}
+        run: |
+          if [ "$SUITE" = "all" ]; then
+            npx playwright test
+          else
+            npx playwright test --grep "@$SUITE"
+          fi
+
+      # Smoke alone never runs the new @feature or @sanity tests a pull request adds.
+      # Run every spec file the pull request adds or changes, with its own output folder so the
+      # smoke HTML report and JUnit file above are kept.
+      - name: Run changed specs (pull requests)
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        run: |
+          git diff --name-only --relative --diff-filter=AM "origin/${GITHUB_BASE_REF}...HEAD" -- tests/ \
+            | grep -E '\.spec\.ts$' > changed-specs.txt || true
+          if [ -s changed-specs.txt ]; then
+            echo "Changed specs:"; cat changed-specs.txt
+            xargs -d '\n' -a changed-specs.txt npx playwright test --reporter=list --output=test-results-changed
+          else
+            echo "No spec files changed."
+          fi
+
+      # Allure 3 report built from allure-results/ (allurerc.mjs). Download the artifact and run
+      # `npx allure open allure-report` from e2e/ to view it.
+      - name: Generate Allure report
+        if: ${{ !cancelled() }}
+        run: npx allure generate allure-results --clean
+
+      - name: Upload Allure report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-report-${{ github.run_id }}
+          path: e2e/allure-report/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ github.run_id }}
+          path: e2e/playwright-report/
+          retention-days: 14
+
+      - name: Upload JUnit results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: junit-${{ github.run_id }}
+          path: e2e/test-results/junit.xml
+          if-no-files-found: ignore
+          retention-days: 14
+
+      # Traces, screenshots and error-context.md: the evidence the qa-heal workflow reads.
+      - name: Upload test results (failure evidence)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ github.run_id }}
+          path: |
+            e2e/test-results/
+            e2e/test-results-changed/
+            !e2e/test-results/**/*.webm
+            !e2e/test-results-changed/**/*.webm
+          if-no-files-found: ignore
+          retention-days: 14
