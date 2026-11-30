@@ -12,4 +12,19 @@ export const USERS = {
     username: 'locked_user',
     password: 'bank_sauce',
   },
+  frozen: {
+    username: 'frozen_user',
+    password: 'bank_sauce',
+    displayName: 'Jordan',
+  },
+  admin: {
+    username: 'admin_user',
+    password: 'admin_sauce',
+    displayName: 'Admin',
+  },
+  overdraft: {
+    username: 'overdraft_user',
+    password: 'bank_sauce',
+    displayName: 'Casey',
+  },
 } as const;

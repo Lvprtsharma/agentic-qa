@@ -15,6 +15,7 @@ export class LoginPage extends BasePage {
   readonly errorMessage: Locator;
   readonly dismissErrorButton: Locator;
   readonly boldElements: Locator;
+  readonly rememberMe: Locator;
 
   constructor(page: Page) {
     super(page);
@@ -32,6 +33,8 @@ export class LoginPage extends BasePage {
     this.dismissErrorButton = this.errorBanner.getByRole('button', { name: 'Dismiss error' });
     // Probe for SB-3-SEC-003: <b> elements rendered anywhere on the page.
     this.boldElements = page.locator('b');
+    // The testid is the visible checkbox role; its aria-checked state tracks the hidden input.
+    this.rememberMe = page.getByTestId('login-remember-me-checkbox');
   }
 
   async goto(): Promise<void> {
@@ -64,6 +67,10 @@ export class LoginPage extends BasePage {
 
   async dismissError(): Promise<void> {
     await this.dismissErrorButton.click();
+  }
+
+  async toggleRememberMe(): Promise<void> {
+    await this.rememberMe.click();
   }
 
   async openForgotPassword(): Promise<void> {
