@@ -24,4 +24,18 @@ export abstract class BasePage {
   exactText(value: string): Locator {
     return this.page.getByText(value, { exact: true });
   }
+
+  alerts(): Locator {
+    return this.page.getByRole('alert');
+  }
+
+  roleLabels(): Locator {
+    return this.page.getByText(/^Role$/i);
+  }
+
+  adminOnlyControls(): Locator {
+    return this.page
+      .getByRole('button', { name: /admin/i })
+      .or(this.page.getByRole('link', { name: /admin/i }));
+  }
 }

@@ -27,3 +27,37 @@ export const FORGOT_PASSWORD_TEXT = {
 export const DASHBOARD_TEXT = {
   welcome: (displayName: string): string => `Welcome back, ${displayName}`,
 } as const;
+
+// Texts observed for Jira SB-4 (doc/jira-sb-4-app-mapping.md and the verification report).
+export const SB4_TEXT = {
+  frozenBannerTitle: 'Account Frozen:',
+  frozenBannerMessage:
+    'Money movement actions are disabled while your account is frozen. Please contact support.',
+  frozenQuickActionsNotice: 'Actions disabled — your account is frozen. Contact support to unfreeze.',
+  transferFrozenBanner: 'Transfers are disabled while your account is frozen.',
+  adminProfile: {
+    username: 'admin_user',
+    firstName: 'Admin',
+    lastName: 'User',
+    email: 'admin@securebank.example.com',
+    phone: '(415) 555-0001',
+    address: '1 SecureBank Plaza, San Francisco, CA 94111',
+  },
+  overdraft: {
+    checkingAccountName: 'Everyday Checking',
+    checkingMaskedNumber: '****4321',
+    checkingName: 'Everyday Checking ****4321',
+    checkingType: 'Checking',
+    checkingBalance: '-$342.18',
+    checkingStatus: 'Overdrawn',
+    checkingStateBalance: -342.18,
+    savingsAccountName: 'Emergency Savings',
+    savingsMaskedNumber: '****8765',
+    savingsName: 'Emergency Savings ****8765',
+    savingsBalance: '$1,250.00',
+    savingsStatus: 'Active',
+    netWorth: '$907.82',
+    feeDescription: 'Overdraft Fee',
+    feeAmount: '-$35.00',
+  },
+} as const;
